@@ -72,5 +72,5 @@ Deploy on Cloud (AWS/GCP/Heroku)
 👨‍💻 Author
 
 Ishan Mishra
-💼 LinkedIn - https://www.linkedin.com/in/ihrm-ishan/
-📧 Email: ihrm.aiml@gmail.com
+💼 LinkedIn - https://www.linkedin.com/in/shreyash-babar-939991263
+📧 Email: shreyashbbar91@gmail.com
